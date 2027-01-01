@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
-  "version": 14,
-  "updated_at": "2026-11-20T21:33:35Z",
+  "version": 15,
+  "updated_at": "2027-01-01T18:57:33Z",
   "chains": {
     "ethereum": {
       "kind": "evm",
@@ -152,7 +152,7 @@
           "owner": "polkachu"
         },
         {
-          "url": "https://rpc.solidrpc.io/public/evm/1",
+          "url": "https://public.solidrpc.io/evm/1",
           "priority": 250,
           "owner": "solidrpc"
         },
@@ -352,7 +352,7 @@
           "owner": "fastnode"
         },
         {
-          "url": "https://rpc.solidrpc.io/public/evm/56",
+          "url": "https://public.solidrpc.io/evm/56",
           "priority": 320,
           "owner": "solidrpc"
         },
@@ -467,7 +467,7 @@
           "owner": "mev-x"
         },
         {
-          "url": "https://rpc.solidrpc.io/public/evm/137",
+          "url": "https://public.solidrpc.io/evm/137",
           "priority": 150,
           "owner": "solidrpc"
         },
@@ -607,7 +607,7 @@
           "owner": "polkachu"
         },
         {
-          "url": "https://rpc.solidrpc.io/public/evm/8453",
+          "url": "https://public.solidrpc.io/evm/8453",
           "priority": 190,
           "owner": "solidrpc"
         },
